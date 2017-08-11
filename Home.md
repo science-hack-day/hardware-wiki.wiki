@@ -1,7 +1,7 @@
 Welcome to the Hardware Workshop wiki!
 This is the wiki where we show the available tools we have available, as well as some guides on how to use them. Also included are some links to easy tutorials on different hardware hacking techniques!
 
-# Tools Listing
+# Tools and Materials Listing
 Here are a listing of the tools and materials we have available and some guides on how to use them.
 
 ### Electronics
