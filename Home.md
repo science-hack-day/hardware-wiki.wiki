@@ -1,0 +1,38 @@
+Welcome to the Hardware Workshop wiki!
+This is the wiki where we show the available tools we have available, as well as some guides on how to use them. Also included are some links to easy tutorials on different hardware hacking techniques!
+
+# Tools Listing
+Here are a listing of the tools and materials we have available and some guides on how to use them.
+
+### Electronics
+* Electronics Tools: Multimeter, soldering irons, solder, flux bottle
+* Basic Electronics Components: Passives, LEDs (assorted + RGB), wire, elec. tape, heat-shrink tubing, breadboards, blank circuit boards, assort common connectors, etc.
+* Arduinos (standard, micro) & accessories + USB adaptors 
+* Motors, Steppers, motion control components (belts, pulleys, etc.)
+* Assorted Sensors (light, sound, motion)
+* Battery Packs + Batteries (3,5,12 volt output)
+* Random Electronics Junk (adapters, connectors, power supplies, etc.)
+
+
+### Workshop Hand Tools
+* Cordless Drills w/ screw / drill bits
+* Cordless Jigsaw
+* Dremel
+* Glue Guns
+* Screw Drivers (standard + tiny), Wrenches, Hex Wrenches, Cutters, etc.
+* Staple Gun + Staples
+
+### Workshop Equipment
+* 3D Printer
+* Drill Press
+* Miter Saw
+* Shop Vacuum
+* X-Carve
+
+### Supplies / Materials
+* Assorted Fasteners (screws, etc.), 
+* T-Slot Extrusions w/ hardware
+* Wood (sheet, doles), Plastic (HDPE), Cardboard, Foam, Card Stock, Glue (multiple), ShapeLock (low-temp plastic)
+* Zip Ties, Rubberbands, Tape, Binding Wire, Thick wire (clothes hanger), Twine, Plastic Cord (weedwacker)
+
+# Useful Tutorials
