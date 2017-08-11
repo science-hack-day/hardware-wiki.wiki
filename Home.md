@@ -37,4 +37,8 @@ Here are a listing of the tools and materials we have available and some guides 
 * Wood (sheet, doles), Plastic (HDPE), Cardboard, Foam, Card Stock, Glue (multiple), ShapeLock (low-temp plastic)
 * Zip Ties, Rubberbands, Tape, Binding Wire, Thick wire (clothes hanger), Twine, Plastic Cord (weedwacker)
 
+### Safety
+* Fire Extinguisher
+* First Aid Kit
+
 # Useful Tutorials
