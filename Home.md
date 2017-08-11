@@ -14,7 +14,8 @@ Here are a listing of the tools and materials we have available and some guides 
 * Random Electronics Junk (adapters, connectors, power supplies, etc.)
 
 
-### Workshop Hand Tools
+### Workshop Tools
+* Clamps
 * Cordless Drills w/ screw / drill bits
 * Cordless Jigsaw
 * Dremel
