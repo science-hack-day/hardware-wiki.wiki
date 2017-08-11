@@ -27,6 +27,7 @@ Here are a listing of the tools and materials we have available and some guides 
 * 3D Printer
 * Drill Press
 * Miter Saw
+* Saw Horses
 * Shop Vacuum
 * X-Carve
 
