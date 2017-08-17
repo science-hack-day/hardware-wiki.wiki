@@ -42,3 +42,5 @@ Here are a listing of the tools and materials we have available and some guides 
 * First Aid Kit
 
 # Useful Tutorials
+* [3D Printing](https://www.noisebridge.net/wiki/3D_Printing)
+* Drill Press
