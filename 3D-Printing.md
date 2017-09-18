@@ -1,6 +1,6 @@
 Source: [Noisebridge docs](https://www.noisebridge.net/wiki/3D_Printing)
 
-* Monoprice Miniprinters
+# Monoprice Miniprinters
 
 ![Monoprice printer](https://images.monoprice.com/productlargeimages/270031.jpg)
 
@@ -8,14 +8,14 @@ We have a Monoprice Select Mini 3D Printer. Information on its specifications is
 
 To print your file on the Monoprice Miniprinters, you can do it one of two ways. [http://downloads.monoprice.com/files/manuals/15365_Manual_160415.pdf Full instruction manual is available].
 
-# Use the THREED 3D Printer Terminal.
-# Install the Slic3r software on your own computer.
+* Use the THREED 3D Printer Terminal.
+* Install the Slic3r software on your own computer.
 
 If you are new to 3D printing, you can start by printing a Science Hack Day logo fridge magnet which you can [https://www.thingiverse.com/thing:2540005 download from Thingiverse].
 
 ![Science Hack Day Logo](http://sciencehackday.org/images/logos/logo.png)
 
-** Installing Software on your laptop
+## Installing Software on your laptop
 * Install [Slicer](http://slic3r.org/).
 * Download the [Monoprice printer configuration file](https://drive.google.com/file/d/0ByPjSf143rlyNXRLeTFMbWR2NHM/view).
 * Open Slicer and click File Menu --> Load Config Bundle..
@@ -25,7 +25,7 @@ If you are new to 3D printing, you can start by printing a Science Hack Day logo
     * Printer Settings tab > print size: 60mm x 60mm
 * Turn your STL file into a GCODE file with the MONOPRICE settings before putting the GCODE onto an SD card and putting it into the monoprice printer.
 
-** Running the Print on your Laptop
+## Running the Print on your Laptop
 
 1. Open the Slicer app
 
@@ -71,17 +71,17 @@ Note: Don't use the path as shown on screen, pick the "F:" drive. Sometimes, the
 
 14. If the blue masking tape is damaged in the process, remove it and apply some fresh masking tape to the printer surface.
 
-** Filaments
+## Filaments
 There are many colors of filament spools to use for printing projects. Take note of which plastic type your filament is and choose settings appropriately. The wrong plastic can damage the printer and make your prints look look like drek.
 
-*** ABS Plastic
+### ABS Plastic
 * Feedrate: 80
 * Travel feedrate: 80
 * Temperature: 230 degrees C
 * Print on yellow kapton tape
 * Smells like cancer
 
-*** PLA Plastic
+### PLA Plastic
 * Feedrate: 80
 * Travel feedrate: 100
 * Temperature: 180 degrees C
