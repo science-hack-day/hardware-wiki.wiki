@@ -1,6 +1,6 @@
 Source: [Noisebridge docs](https://www.noisebridge.net/wiki/3D_Printing)
 
-== Monoprice Miniprinters ==
+* Monoprice Miniprinters
 
 ![Monoprice printer](https://images.monoprice.com/productlargeimages/270031.jpg)
 
@@ -13,45 +13,45 @@ To print your file on the Monoprice Miniprinters, you can do it one of two ways.
 
 If you are new to 3D printing, you can start by printing a Science Hack Day logo fridge magnet which you can [https://www.thingiverse.com/thing:2540005 download from Thingiverse].
 
-[[File:Noisebridge_logo.jpg]]
+![Science Hack Day Logo](http://sciencehackday.org/images/logos/logo.png)
 
-=== Printing on your own computer ===
-* Install [http://slic3r.org/ Slicer].
-* Download the [https://drive.google.com/file/d/0ByPjSf143rlyNXRLeTFMbWR2NHM/view Monoprice printer configuration file].
+** Installing Software on your laptop
+* Install [Slicer](http://slic3r.org/).
+* Download the [Monoprice printer configuration file](https://drive.google.com/file/d/0ByPjSf143rlyNXRLeTFMbWR2NHM/view).
 * Open Slicer and click File Menu --> Load Config Bundle..
 * Select the previously downloaded config file.
-* Verify important settings like (see [http://downloads.monoprice.com/files/manuals/15365_Manual_160415.pdf] of manual for more recommendation):
+* Verify important settings like (see [manual](http://downloads.monoprice.com/files/manuals/15365_Manual_160415.pdf) for more recommendations):
     * Printer Settings tab > bed size: 120mm x 120mm
     * Printer Settings tab > print size: 60mm x 60mm
 * Turn your STL file into a GCODE file with the MONOPRICE settings before putting the GCODE onto an SD card and putting it into the monoprice printer.
 
-=== Printing on the Threed ===
+** Running the Print on your Laptop
 
 1. Open the Slicer app
 
-[[File:00_slicer.PNG]]
+![Slicer App logo](https://www.noisebridge.net/wiki/File:00_slicer.PNG)
 
 2. In the slicer window, click Add...
 
-[[File:01_slicer_window.PNG]]
+![Slicer Window 1](https://www.noisebridge.net/wiki/File:01_slicer_window.PNG)
 
 3. Choose the file you want to print (there is a test file in /Documents/Slic3r/noisebridgelogo2.stl which you can [http://www.thingiverse.com/thing:8751 download from Thingiverse])
 
-[[File:03_slicer_add_documents_slicer.PNG]]
+![Add Documents](https://www.noisebridge.net/wiki/File:03_slicer_add_documents_slicer.PNG)
 
-4. Select the noisebridge logo file or your own.
+4. Select the shd logo file or your own.
 
-[[File:04_noisebridge_logo_file.PNG]]
+![Add Documents](https://thingiverse-production-new.s3.amazonaws.com/renders/d0/af/02/48/62/f5467c8f47a4b2db963ce4a08abb8871_preview_featured.jpg)
 
 5. The file shows up in the preview window.
 
-[[File:04_slicer_imported.PNG]]
+![Slicer imported view](https://www.noisebridge.net/wiki/File:04_slicer_imported.PNG)
 
 6. Click "Export G-code" to export the g-code file to the SD card (inserted in the computer).
 
 Note: Don't use the path as shown on screen, pick the "F:" drive. Sometimes, the SD-card isn't recognized unless you take out the adapter, insert the SD-card into that and put the whole module in!
 
-[[File:05_export_gcode.PNG]]
+![Export G-code](https://www.noisebridge.net/wiki/File:05_export_gcode.PNG)
 
 7. Remove the SD card from the micro SD card adapter in the Threed computer.
 
@@ -71,47 +71,17 @@ Note: Don't use the path as shown on screen, pick the "F:" drive. Sometimes, the
 
 14. If the blue masking tape is damaged in the process, remove it and apply some fresh masking tape to the printer surface.
 
-=== Printing from your own laptop ===
-# Software Installation
-## Download and install [http://www.ftdichip.com/Drivers/VCP.htm FTDI Drivers].
-## Download and install [http://replicat.org/download ReplicatorG].
-# Software Configuration
-## Open ReplicatorG.
-## Choose the menu '''File > Open...''' and select the STL file you want to print (It will probably be in your downloads folder if you got it from a web site like Thingiverse.).
-## Choose the menu '''Machine > Machine Type > The Replicator Dual'''.
-## Choose the menu '''Machine > Connection (Serial port) > /dev/tty.usbmodem1411'''.
-## 
-# Generate GCode from your STL file.
-# Click Connect to device. (If you have trouble, see Connection Troubleshooting below.)
-
-* Connection Troubleshooting
-** Connection error: The serial port named '/dev/tty.usbmodem1411' could not be found.
-*** It may not be turned on and plugged in.
-* Printing Troubleshooting
-** It stops printing midway through.
-*** Are you browsing the Internet memes with Replicator in the background? It can't print very far in the background. Alt-tab/command-tab to bring ReplicatorG to foreground every time it stops and it will resume. This is one of the main reasons to start using the SD card to print: You can use your computer for other things without slowing down or stopping prints.
-
-=== Printing from an SD card ===
-# Put files ending in .gcode on an SD card
-# Insert SD card into the side-facing slot on the front right side of the case. 
-# Press DOWN ARROW till you reach Print from SD card
-# Press CENTER SELECT
-
-
-=== Printing from the [[Threed]] printstation PC ===
-A [[Threed]] printer computer station is connected to the printer.
-
-=== Filaments ===
+** Filaments
 There are many colors of filament spools to use for printing projects. Take note of which plastic type your filament is and choose settings appropriately. The wrong plastic can damage the printer and make your prints look look like drek.
 
-==== ABS Plastic ====
+*** ABS Plastic
 * Feedrate: 80
 * Travel feedrate: 80
 * Temperature: 230 degrees C
 * Print on yellow kapton tape
 * Smells like cancer
 
-==== PLA Plastic ====
+*** PLA Plastic
 * Feedrate: 80
 * Travel feedrate: 100
 * Temperature: 180 degrees C
