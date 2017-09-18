@@ -11,7 +11,7 @@ To print your file on the Monoprice Miniprinters, you can do it one of two ways.
 # Use the THREED 3D Printer Terminal.
 # Install the Slic3r software on your own computer.
 
-If you are new to 3D printing, you can start by printing a Noisebridge symbol fridge magnet which you can [http://www.thingiverse.com/thing:8751 download from Thingiverse].
+If you are new to 3D printing, you can start by printing a Science Hack Day logo fridge magnet which you can [https://www.thingiverse.com/thing:2540005 download from Thingiverse].
 
 [[File:Noisebridge_logo.jpg]]
 
