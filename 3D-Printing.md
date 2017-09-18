@@ -6,12 +6,12 @@ Source: [Noisebridge docs](https://www.noisebridge.net/wiki/3D_Printing)
 
 We have a Monoprice Select Mini 3D Printer. Information on its specifications is found here: https://www.monoprice.com/product?p_id=15365. They key thing to note is it has a 12cm cube of buildable area. [http://mpselectmini.com/](MPSelectMini.com) has a wealth of information about them.
 
-To print your file on the Monoprice Miniprinters, you can do it one of two ways. [http://downloads.monoprice.com/files/manuals/15365_Manual_160415.pdf Full instruction manual is available].
+To print your file on the Monoprice Miniprinters, you can do it one of two ways. [Full instruction manual is available](http://downloads.monoprice.com/files/manuals/15365_Manual_160415.pdf ).
 
 * Use the THREED 3D Printer Terminal.
 * Install the Slic3r software on your own computer.
 
-If you are new to 3D printing, you can start by printing a Science Hack Day logo fridge magnet which you can [https://www.thingiverse.com/thing:2540005 download from Thingiverse].
+If you are new to 3D printing, you can start by printing a Science Hack Day logo fridge magnet which you can [download from Thingiverse](https://www.thingiverse.com/thing:2540005).
 
 ![Science Hack Day Logo](http://sciencehackday.org/images/logos/logo.png)
 
