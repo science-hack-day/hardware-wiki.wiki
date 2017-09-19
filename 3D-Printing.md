@@ -31,7 +31,7 @@ If you are new to 3D printing, you can start by printing a Science Hack Day logo
 
 1. Open the Slicer app
 
-![Slicer App logo](https://www.noisebridge.net/images/2/28/00_slicer.PNG)
+![Slic3r logo](https://github.com/science-hack-day/hardware-wiki/blob/master/images/1.Slic3r%20app%20logo.png?raw=true)
 
 2. In the slicer window, click Add...
 
