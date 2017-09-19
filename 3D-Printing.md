@@ -4,13 +4,14 @@ Source: [Noisebridge docs](https://www.noisebridge.net/wiki/3D_Printing)
 
 ![Monoprice printer](https://images.monoprice.com/productlargeimages/270031.jpg)
 
-We have a Monoprice Select Mini 3D Printer. Information on its specifications is found here: https://www.monoprice.com/product?p_id=15365.
+We have a Monoprice Select Mini 3D Printer.
+Information on its specifications is found here:
+https://www.monoprice.com/product?p_id=15365.
+
+The full instruction manual is found here:
+http://downloads.monoprice.com/files/manuals/15365_Manual_160415.pdf
+
 They key thing to note is it has a 12cm cube of buildable area. [http://mpselectmini.com/](MPSelectMini.com) has a wealth of information about them.
-
-To print your file on the Monoprice Miniprinters, you can do it one of two ways. [Full instruction manual is available](http://downloads.monoprice.com/files/manuals/15365_Manual_160415.pdf ).
-
-* Use the THREED 3D Printer Terminal.
-* Install the Slic3r software on your own computer.
 
 If you are new to 3D printing, you can start by printing a Science Hack Day logo fridge magnet which you can [download from Thingiverse](https://www.thingiverse.com/thing:2540005).
 
@@ -30,15 +31,15 @@ If you are new to 3D printing, you can start by printing a Science Hack Day logo
 
 1. Open the Slicer app
 
-![Slicer App logo](https://www.noisebridge.net/wiki/File:00_slicer.PNG)
+![Slicer App logo](https://www.noisebridge.net/images/File:00_slicer.PNG)
 
 2. In the slicer window, click Add...
 
-![Slicer Window 1](https://www.noisebridge.net/wiki/File:01_slicer_window.PNG)
+![Slicer Window 1](https://www.noisebridge.net/images/File:01_slicer_window.PNG)
 
 3. Choose the file you want to print (there is a test file in /Documents/Slic3r/noisebridgelogo2.stl which you can [http://www.thingiverse.com/thing:8751 download from Thingiverse])
 
-![Add Documents](https://www.noisebridge.net/wiki/File:03_slicer_add_documents_slicer.PNG)
+![Add Documents](https://www.noisebridge.net/images/File:03_slicer_add_documents_slicer.PNG)
 
 4. Select the shd logo file or your own.
 
@@ -46,13 +47,13 @@ If you are new to 3D printing, you can start by printing a Science Hack Day logo
 
 5. The file shows up in the preview window.
 
-![Slicer imported view](https://www.noisebridge.net/wiki/File:04_slicer_imported.PNG)
+![Slicer imported view](https://www.noisebridge.net/images/File:04_slicer_imported.PNG)
 
 6. Click "Export G-code" to export the g-code file to the SD card (inserted in the computer).
 
 Note: Don't use the path as shown on screen, pick the "F:" drive. Sometimes, the SD-card isn't recognized unless you take out the adapter, insert the SD-card into that and put the whole module in!
 
-![Export G-code](https://www.noisebridge.net/wiki/File:05_export_gcode.PNG)
+![Export G-code](https://www.noisebridge.net/images/File:05_export_gcode.PNG)
 
 7. Remove the SD card from the micro SD card adapter in the Threed computer.
 
