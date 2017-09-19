@@ -15,7 +15,7 @@ They key thing to note is it has a 12cm cube of buildable area. [http://mpselect
 
 If you are new to 3D printing, you can start by printing a Science Hack Day logo fridge magnet which you can [download from Thingiverse](https://www.thingiverse.com/thing:2540005).
 
-![Science Hack Day Logo](http://sciencehackday.org/images/logos/logo.png)
+![Science Hack Day Logo rendering](https://github.com/science-hack-day/hardware-wiki/blob/master/images/shd%20thingiverse.jpg?raw=true)
 
 ## Installing Software on your laptop
 * Install [Slicer](http://slic3r.org/).
@@ -37,23 +37,19 @@ If you are new to 3D printing, you can start by printing a Science Hack Day logo
 
 ![Slicer Window 1](https://www.noisebridge.net/images/1/1e/01_slicer_window.PNG)
 
-3. Choose the file you want to print (there is a test file in /Documents/Slic3r/noisebridgelogo2.stl which you can [http://www.thingiverse.com/thing:8751 download from Thingiverse])
+3. Choose the file (.STL format) you want to print (there is a [test file](https://www.thingiverse.com/thing:2540005) you can download from Thingiverse, or you can select your own)
 
-![Add Documents](https://www.noisebridge.net/images/3/35/03_slicer_add_documents_slicer.PNG)
+![Add Documents](https://github.com/science-hack-day/hardware-wiki/blob/master/images/select%20file.png?raw=true)
 
-4. Select the shd logo file or your own.
+4. The file shows up in the preview window.
 
-![Add Documents](https://www.noisebridge.net/images/2/24/04_noisebridge_logo_file.PNG)
+![Slicer imported view](https://github.com/science-hack-day/hardware-wiki/blob/master/images/preview%20file.png?raw=true)
 
-5. The file shows up in the preview window.
-
-![Slicer imported view](https://www.noisebridge.net/wiki/File:04_slicer_imported.PNG)
-
-6. Click "Export G-code" to export the g-code file to the SD card (inserted in the computer).
+5. Click "Export G-code" to export the g-code file to the SD card (inserted in the computer).
 
 Note: Don't use the path as shown on screen, pick the "F:" drive. Sometimes, the SD-card isn't recognized unless you take out the adapter, insert the SD-card into that and put the whole module in!
 
-![Export G-code](https://www.noisebridge.net/images/9/9b/05_export_gcode.PNG)
+![Export G-code](https://github.com/science-hack-day/hardware-wiki/blob/master/images/export%20g-code.png?raw=true)
 
 7. Remove the SD card from the micro SD card adapter in the Threed computer.
 
