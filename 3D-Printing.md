@@ -31,29 +31,29 @@ If you are new to 3D printing, you can start by printing a Science Hack Day logo
 
 1. Open the Slicer app
 
-![Slicer App logo](https://www.noisebridge.net/images/File:00_slicer.PNG)
+![Slicer App logo](https://www.noisebridge.net/images/2/28/00_slicer.PNG)
 
 2. In the slicer window, click Add...
 
-![Slicer Window 1](https://www.noisebridge.net/images/File:01_slicer_window.PNG)
+![Slicer Window 1](https://www.noisebridge.net/images/1/1e/01_slicer_window.PNG)
 
 3. Choose the file you want to print (there is a test file in /Documents/Slic3r/noisebridgelogo2.stl which you can [http://www.thingiverse.com/thing:8751 download from Thingiverse])
 
-![Add Documents](https://www.noisebridge.net/images/File:03_slicer_add_documents_slicer.PNG)
+![Add Documents](https://www.noisebridge.net/images/3/35/03_slicer_add_documents_slicer.PNG)
 
 4. Select the shd logo file or your own.
 
-![Add Documents](https://thingiverse-production-new.s3.amazonaws.com/renders/d0/af/02/48/62/f5467c8f47a4b2db963ce4a08abb8871_preview_featured.jpg)
+![Add Documents](https://www.noisebridge.net/images/2/24/04_noisebridge_logo_file.PNG)
 
 5. The file shows up in the preview window.
 
-![Slicer imported view](https://www.noisebridge.net/images/File:04_slicer_imported.PNG)
+![Slicer imported view](https://www.noisebridge.net/wiki/File:04_slicer_imported.PNG)
 
 6. Click "Export G-code" to export the g-code file to the SD card (inserted in the computer).
 
 Note: Don't use the path as shown on screen, pick the "F:" drive. Sometimes, the SD-card isn't recognized unless you take out the adapter, insert the SD-card into that and put the whole module in!
 
-![Export G-code](https://www.noisebridge.net/images/File:05_export_gcode.PNG)
+![Export G-code](https://www.noisebridge.net/images/9/9b/05_export_gcode.PNG)
 
 7. Remove the SD card from the micro SD card adapter in the Threed computer.
 
