@@ -4,7 +4,8 @@ Source: [Noisebridge docs](https://www.noisebridge.net/wiki/3D_Printing)
 
 ![Monoprice printer](https://images.monoprice.com/productlargeimages/270031.jpg)
 
-We have a Monoprice Select Mini 3D Printer. Information on its specifications is found here: https://www.monoprice.com/product?p_id=15365. They key thing to note is it has a 12cm cube of buildable area. [http://mpselectmini.com/](MPSelectMini.com) has a wealth of information about them.
+We have a Monoprice Select Mini 3D Printer. Information on its specifications is found here: https://www.monoprice.com/product?p_id=15365.
+They key thing to note is it has a 12cm cube of buildable area. [http://mpselectmini.com/](MPSelectMini.com) has a wealth of information about them.
 
 To print your file on the Monoprice Miniprinters, you can do it one of two ways. [Full instruction manual is available](http://downloads.monoprice.com/files/manuals/15365_Manual_160415.pdf ).
 
