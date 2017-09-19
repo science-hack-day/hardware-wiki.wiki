@@ -1,6 +1,6 @@
 Source: [Noisebridge docs](https://www.noisebridge.net/wiki/3D_Printing)
 
-# Monoprice Miniprinters
+# Monoprice Miniprinter
 
 ![Monoprice printer](https://images.monoprice.com/productlargeimages/270031.jpg)
 
