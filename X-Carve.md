@@ -60,6 +60,7 @@ You can adjust the depth of your cut by first selecting the shape you're cutting
 
 <img alt="Depth Slider" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/depth%20slider.png?raw=true" width="40%">
 
+
 As you can see here, selecting the maximum cut depth will mean cutting all the way through the material:
 
 <img alt="Depth Slider Full View" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/Depth%20slider%20full%20view.png?raw=true">
