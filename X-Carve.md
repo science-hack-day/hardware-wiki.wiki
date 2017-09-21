@@ -73,12 +73,12 @@ On the top right corner, you can see a line of buttons for doing just that:
 <img alt="Material, Bit, Cut Settings" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/pre-carve%20settings.png?raw=true">
 
 Be sure to select the right material you're using:
-<img alt="Material Selection" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/Material%20settings.png?raw=true">
+<img alt="Material Selection" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/Material%20settings.png?raw=true" width="75%">
 
 And the bit size, the default bit we have available is 1/4" wide:
-<img alt="Bit Size selection" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/bit%20settings.png?raw=true">
+<img alt="Bit Size selection" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/bit%20settings.png?raw=true" width="75%">
 
 And lastly, cut settings. I recommend sticking with the default settings, but if you have done CNC milling before, feel free to adjust the settings:
-<img alt="Cut Size selection" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/cut%20settings.png?raw=true">
+<img alt="Cut Size selection" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/cut%20settings.png?raw=true" width="75%">
 
 ### Ready to Carve??!!
