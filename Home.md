@@ -1,12 +1,14 @@
 Welcome to the Hardware Workshop wiki!
 This is the wiki to see the list of tools we have, as well as some guides on how to use them. Also included are some links to some good tutorials on different hardware hacking techniques!
 
-# Tutorials for using our Equipment
+# Useful Tutorials
+
+## On using our Equipment
 
 * [3D Printing](https://github.com/science-hack-day/hardware-wiki/wiki/3D-Printing) - How to 3D Print on our Monoprice Printer
 * [X-Carve](https://github.com/science-hack-day/hardware-wiki/wiki/X-Carve:-Our-3D-carving-machine) - How to use our 3D carving machine
 
-# Tutorials on Good Hacking Techniques
+## On Good Hacking Techniques
 
 * [Electronics and Circuits](https://github.com/science-hack-day/hardware-wiki/wiki/Popular-Tutorials-on-Electronics-and-Circuits) - Links to tutorials for electronics
 
