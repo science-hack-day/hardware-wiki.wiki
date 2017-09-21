@@ -56,7 +56,7 @@ Then you can select the depth of the cut. The thickness of the material will det
 
 For instance, if your wooden board is 1" thick, then you can cut the material up to 1" depth, otherwise, you'll start cutting into the table beneath.
 
-You can adjust the depth of your cut by using this slider:
+You can adjust the depth of your cut by first selecting the shape you're cutting, then using this slider to adjust to the depth you want:
 
 <img alt="Depth Slider" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/depth%20slider.png?raw=true" width="40%">
 
