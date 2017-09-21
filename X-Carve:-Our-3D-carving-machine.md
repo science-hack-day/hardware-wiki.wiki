@@ -82,3 +82,7 @@ And lastly, cut settings. I recommend sticking with the default settings, but if
 <img alt="Cut Size selection" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/cut%20settings.png?raw=true" width="25%">
 
 ### Ready to Carve??!!
+Plug in the USB cord from the X-Carve into your laptop, and
+
+Click the 'Carve' button on the top left corner:
+<img alt="Carve btn" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/carve%20btn.png?raw=true" width="50%">
