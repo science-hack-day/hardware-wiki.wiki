@@ -15,6 +15,9 @@ This is the wiki to see the list of tools we have, as well as some guides on how
 # Tools and Materials Listing
 Here are a listing of the tools and materials we have available and some guides on how to use them.
 
+### Crafts
+* Sewing Machine
+
 ### Electronics
 * Electronics Tools: Multimeter, soldering irons, solder, flux bottle
 * Basic Electronics Components: Passives, LEDs (assorted + RGB), wire, elec. tape, heat-shrink tubing, breadboards, blank circuit boards, assort common connectors, etc.
@@ -24,6 +27,19 @@ Here are a listing of the tools and materials we have available and some guides 
 * Battery Packs + Batteries (3,5,12 volt output)
 * Random Electronics Junk (adapters, connectors, power supplies, etc.)
 
+### Supplies / Materials
+* Assorted Fasteners (screws, etc.), 
+* T-Slot Extrusions w/ hardware
+* Wood (sheet, doles), Plastic (HDPE), Cardboard, Foam, Card Stock, Glue (multiple), ShapeLock (low-temp plastic)
+* Zip Ties, Rubberbands, Tape, Binding Wire, Thick wire (clothes hanger), Twine, Plastic Cord (weedwacker)
+
+### Workshop Equipment
+* 3D Printer
+* Drill Press
+* Miter Saw
+* Saw Horses
+* Shop Vacuum
+* X-Carve
 
 ### Workshop Tools
 * Clamps
@@ -34,20 +50,6 @@ Here are a listing of the tools and materials we have available and some guides 
 * Screw / Drill bits
 * Screw Drivers (standard + tiny), Wrenches, Hex Wrenches, Cutters, etc.
 * Staple Gun + Staples
-
-### Workshop Equipment
-* 3D Printer
-* Drill Press
-* Miter Saw
-* Saw Horses
-* Shop Vacuum
-* X-Carve
-
-### Supplies / Materials
-* Assorted Fasteners (screws, etc.), 
-* T-Slot Extrusions w/ hardware
-* Wood (sheet, doles), Plastic (HDPE), Cardboard, Foam, Card Stock, Glue (multiple), ShapeLock (low-temp plastic)
-* Zip Ties, Rubberbands, Tape, Binding Wire, Thick wire (clothes hanger), Twine, Plastic Cord (weedwacker)
 
 ### Safety
 * Ear Protection: Ear Muffs
