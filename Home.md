@@ -47,6 +47,7 @@ Here are a listing of the tools and materials we have available and some guides 
 * Cordless Jigsaw + chargers
 * Dremel
 * Glue Guns
+* Power Cords / Outlets
 * Screw / Drill bits
 * Screw Drivers (standard + tiny), Wrenches, Hex Wrenches, Cutters, etc.
 * Staple Gun + Staples
