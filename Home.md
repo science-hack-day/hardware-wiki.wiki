@@ -4,11 +4,11 @@ This is the wiki to see the list of tools we have, as well as some guides on how
 # Tutorials for using our Equipment
 
 * [3D Printing](https://github.com/science-hack-day/hardware-wiki/wiki/3D-Printing) - How to 3D Print on our Monoprice Printer
-* [X-Carve](https://github.com/science-hack-day/hardware-wiki/wiki/X-Carve) - How to use our 3D carving machine
+* [X-Carve](https://github.com/science-hack-day/hardware-wiki/wiki/X-Carve:-Our-3D-carving-machine) - How to use our 3D carving machine
 
 # Tutorials on Good Hacking Techniques
 
-* [Electronics and Circuits]() - Links to tutorials for electronics
+* [Electronics and Circuits](https://github.com/science-hack-day/hardware-wiki/wiki/Popular-Tutorials-on-Electronics-and-Circuits) - Links to tutorials for electronics
 
 # Tools and Materials Listing
 Here are a listing of the tools and materials we have available and some guides on how to use them.
