@@ -84,8 +84,7 @@ And lastly, cut settings. I recommend sticking with the default settings, but if
 ### Ready to Carve??!!
 
 1. To use the X-Carve, you might have to [install some drivers first](http://x-carve-instructions.inventables.com/xcarve2015/step16/) if you are using Windows.
-
-  If you're a Mac user, you're all set to go!
+If you're a Mac user, you're all set to go!
 
 2. Plug in the USB cord from the X-Carve into your laptop
 
