@@ -50,8 +50,12 @@ When you're doing an outline cut, there are three options available:
 
 <img alt="Cutting inside path example" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/outline-inside.png?raw=true" width="40%">
 
-## If things
+### Selecting Depth of Cut
 
-[Manual](http://x-carve-instructions.inventables.com/1000mm/)
+Then you can select the depth of the cut. The thickness of the material will determine the maximum cut depth you have.
 
-[Easel](http://easel.inventables.com/)
+For instance, if your wooden board is 1" thick, then you can cut the material up to 1" depth, otherwise, you'll start cutting into the table beneath.
+
+You can adjust the depth of your cut by using this slider:
+<img alt="Depth Slider" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/outline-inside.png?raw=true" width="40%">
+
