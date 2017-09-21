@@ -26,10 +26,10 @@ Here are a listing of the tools and materials we have available and some guides 
 ### Workshop Tools
 * Clamps
 * Cordless Drills + chargers
-* Screw / Drill bits
 * Cordless Jigsaw + chargers
 * Dremel
 * Glue Guns
+* Screw / Drill bits
 * Screw Drivers (standard + tiny), Wrenches, Hex Wrenches, Cutters, etc.
 * Staple Gun + Staples
 
