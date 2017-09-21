@@ -12,13 +12,13 @@ If you are new to CNC machining, you can start by checking out some sample proje
 X-Carve comes with free software, [Easel](http://easel.inventables.com/), for designing and powering the machine.
 Designing for the X-Carve generally involves designing a series of 2D shapes, and then determining how you want the X-Carve to cut out each shape.
 
-1. **Drawing 2D shapes**
+### Drawing 2D shapes
 Here's a good tutorial on how to draw shapes in Easel:
 https://discuss.inventables.com/t/easel-101-video/34085
 
 You can also draw 2D shapes in a vector graphics software, such as [Inkscape](https://inkscape.org/en/), and import the [.SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) file into Easel.
 
-2. **Selecting Cut Type**
+### Selecting Cut Type
 
 You can either _fill the whole interior of a shape_, or
 
@@ -28,27 +28,27 @@ cut the _outline of a shape_
 
 ![Outline Cut](https://github.com/science-hack-day/hardware-wiki/blob/master/images/Cut%20outline.png?raw=true)
 
+The default bit has a width of 1/4". This means when the X-Carve is cutting, which means that the cut path will 1/4" wide.
 
-
-The default bit has a width of 1/4". This means when the X-Carve is cutting, the cut path is 1/4" wide.
-
+#### Fill Cut
 When you're doing a fill cut, this usually means the corners of your cut will have a 1/4" radius to it. 
 
-![Fill cut example](https://github.com/science-hack-day/hardware-wiki/blob/master/images/rounded%20star.png?raw=true)
+<img alt="Fill cut example" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/rounded%20star.png?raw=true" width="40%">
 
+#### Outline Cut
 When you're doing an outline cut, there are three options available:
 
-a. Cutting along the path: (Black line shows the material that is cut away; blue path is the 2D shape you drew)
+1. Cutting along the path: (Black line shows the material that is cut away; blue path is the 2D shape you drew)
 
-![Cutting along path example](https://github.com/science-hack-day/hardware-wiki/blob/master/images/on-path.png?raw=true)
+<img alt="Cutting along path example" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/on-path.png?raw=true" width="40%">
 
-b. Cutting outside the path:
+2. Cutting outside the path:
 
-![Cutting outside path example](https://github.com/science-hack-day/hardware-wiki/blob/master/images/outline-outside.png?raw=true)
+<img alt="Cutting outside path example" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/outline-outside.png?raw=true" width="40%">
 
-c. Cutting inside the path:
+3. Cutting inside the path:
 
-https://github.com/science-hack-day/hardware-wiki/blob/master/images/outline-inside.png?raw=true
+<img alt="Cutting inside path example" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/outline-inside.png?raw=true" width="40%">
 
 ## If things
 
