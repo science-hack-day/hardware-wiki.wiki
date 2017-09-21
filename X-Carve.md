@@ -12,21 +12,43 @@ If you are new to CNC machining, you can start by checking out some sample proje
 X-Carve comes with free software, [Easel](http://easel.inventables.com/), for designing and powering the machine.
 Designing for the X-Carve generally involves designing a series of 2D shapes, and then determining how you want the X-Carve to cut out each shape.
 
-1. Drawing 2D shapes
+1. **Drawing 2D shapes**
 Here's a good tutorial on how to draw shapes in Easel:
 https://discuss.inventables.com/t/easel-101-video/34085
 
 You can also draw 2D shapes in a vector graphics software, such as [Inkscape](https://inkscape.org/en/), and import the [.SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) file into Easel.
 
-2. Selecting Cut Type
+2. **Selecting Cut Type**
 
-You can either cut the outline of a shape or
+You can either _fill the whole interior of a shape_, or
+
+![Fill Cut](https://github.com/science-hack-day/hardware-wiki/blob/master/images/Cut%20fill.png?raw=true)
+
+cut the _outline of a shape_
 
 ![Outline Cut](https://github.com/science-hack-day/hardware-wiki/blob/master/images/Cut%20outline.png?raw=true)
 
-fill the whole interior of a shape.
 
-![Fill Cut](https://github.com/science-hack-day/hardware-wiki/blob/master/images/Cut%20fill.png?raw=true)
+
+The default bit has a width of 1/4". This means when the X-Carve is cutting, the cut path is 1/4" wide.
+
+When you're doing a fill cut, this usually means the corners of your cut will have a 1/4" radius to it. 
+
+![Fill cut example](https://github.com/science-hack-day/hardware-wiki/blob/master/images/rounded%20star.png?raw=true)
+
+When you're doing an outline cut, there are three options available:
+
+a. Cutting along the path: (Black line shows the material that is cut away; blue path is the 2D shape you drew)
+
+![Cutting along path example](https://github.com/science-hack-day/hardware-wiki/blob/master/images/on-path.png?raw=true)
+
+b. Cutting outside the path:
+
+![Cutting outside path example](https://github.com/science-hack-day/hardware-wiki/blob/master/images/outline-outside.png?raw=true)
+
+c. Cutting inside the path:
+
+https://github.com/science-hack-day/hardware-wiki/blob/master/images/outline-inside.png?raw=true
 
 ## If things
 
