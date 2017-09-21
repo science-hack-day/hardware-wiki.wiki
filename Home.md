@@ -8,6 +8,7 @@ Feel free to add to and edit this wiki as you see fit.
 ## On using our Equipment
 
 * [3D Printing](https://github.com/science-hack-day/hardware-wiki/wiki/3D-Printing) - How to 3D Print on our Monoprice Printer
+* [Sewing Machine]()
 * [X-Carve](https://github.com/science-hack-day/hardware-wiki/wiki/X-Carve:-Our-3D-carving-machine) - How to use our 3D carving machine
 
 ## On Good Hacking Techniques
