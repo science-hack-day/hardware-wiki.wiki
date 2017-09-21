@@ -1,5 +1,5 @@
 Welcome to the Hardware Workshop wiki!
-This is the wiki where we show the available tools we have available, as well as some guides on how to use them. Also included are some links to easy tutorials on different hardware hacking techniques!
+This is the wiki to see the list of tools we have, as well as some guides on how to use them. Also included are some links to some good tutorials on different hardware hacking techniques!
 
 # Useful Tutorials for using our equipment
 
