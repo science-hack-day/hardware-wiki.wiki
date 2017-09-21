@@ -48,5 +48,9 @@ Here are a listing of the tools and materials we have available and some guides 
 * Zip Ties, Rubberbands, Tape, Binding Wire, Thick wire (clothes hanger), Twine, Plastic Cord (weedwacker)
 
 ### Safety
+* Ear Protection: Ear Muffs
+* Eye Protection: Goggles / Safety Glasses
 * Fire Extinguisher
 * First Aid Kit
+* Gloves
+* Respiratory Protection: Masks
