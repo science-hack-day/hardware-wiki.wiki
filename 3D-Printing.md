@@ -90,3 +90,4 @@ There are many colors of filament spools to use for printing projects. Take note
 * [Inkscape](https://inkscape.org/en/): for making 2D dxf files
 * [OpenSCAD](http://www.openscad.org/): for making 3D STL files
 * [Tutorial for converting 2D dxf files to 3D extrusions](http://repraprip.blogspot.com/2011/05/inkscape-to-openscad-dxf-tutorial.html)
+* [Useful Slic3r Settings](http://manual.slic3r.org/simple-mode/simple-mode)
