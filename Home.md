@@ -13,6 +13,7 @@ Feel free to add to and edit this wiki as you see fit.
 ## On Good Hacking Techniques
 
 * [Electronics and Circuits](https://github.com/science-hack-day/hardware-wiki/wiki/Popular-Tutorials-on-Electronics-and-Circuits) - Links to tutorials for electronics
+- [Programming Microcontrollers](https://github.com/science-hack-day/hardware-wiki/wiki/Tutorials-for-Popular-Microcontrollers)
 
 # Tools and Materials Listing
 Here are a listing of the tools and materials we have available and some guides on how to use them.
