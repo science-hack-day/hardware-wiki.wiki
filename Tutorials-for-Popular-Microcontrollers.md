@@ -1,4 +1,5 @@
-Particle Photon Docs: https://docs.particle.io/guide/getting-started/intro/photon/
+Particle Photon Docs:
+- [Getting started guide](https://docs.particle.io/guide/getting-started/intro/photon/)
 
 Useful Raspberry Pi tutorials:
 - [Programming on a Pi via SSH](https://docs.particle.io/guide/getting-started/intro/photon/)
