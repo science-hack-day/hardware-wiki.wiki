@@ -72,12 +72,7 @@ Note: Don't use the path as shown on screen, pick the "F:" drive. Sometimes, the
 ## Filaments
 There are many colors of filament spools to use for printing projects. Take note of which plastic type your filament is and choose settings appropriately. The wrong plastic can damage the printer and make your prints look look like drek.
 
-### ABS Plastic
-* Feedrate: 80
-* Travel feedrate: 80
-* Temperature: 230 degrees C
-* Print on yellow kapton tape
-* Smells like cancer
+### ABS Plastic - We're not allowing ABS at this venue, as there isn't good venting
 
 ### PLA Plastic
 * Feedrate: 80
