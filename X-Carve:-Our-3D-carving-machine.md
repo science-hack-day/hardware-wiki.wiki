@@ -92,3 +92,41 @@ If you're a Mac user, you're all set to go!
 
 4. Click the 'Carve' button on the top left corner:
 <img alt="Carve btn" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/carve%20btn.png?raw=true" width="50%">
+
+#### Carving Settings
+1. Measure your material
+
+When you get to this screen, measure the width of your material, and enter the thickness and material type in the fields.
+
+<img alt="Measure material" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/XCarve%20-%20Measure%20material.png?raw=true" width="100%">
+
+To measure the material thickness, you can [use a caliper](https://makezine.com/2015/11/13/how-to-use-your-digital-calipers-7-tips/):
+![Caliper](https://makezine.com/2015/11/13/how-to-use-your-digital-calipers-7-tips/)
+
+2. Secure your materal
+
+Next, you should make sure your material is properly secured onto the work surface.
+
+![Clamp material screen](https://github.com/science-hack-day/hardware-wiki/blob/master/images/XCarve%20-%20Clamp.png?raw=true)
+
+Make sure your material does not budge when you move it, and the router is not going to run into the clamps when it starts
+
+![Clamp down material](https://github.com/science-hack-day/hardware-wiki/blob/master/images/XCarve%20Securing.JPG?raw=true)
+
+3. Confirm the type of bit you will be using for your cut
+
+![Confirm bit screen](https://github.com/science-hack-day/hardware-wiki/blob/master/images/XCarve%20-%20Confirm%20the%20bit.png?raw=true)
+
+Our default bit is usually the 1/4" straight cut bit, which looks like this:
+![1/4 bit](https://ballewsaw.com/media/catalog/product/cache/1/image/265x265/9df78eab33525d08d6e5fb8d27136e95/4/8/48-006.jpg)
+
+You can use a pair of calipers to confirm the width of the bit if you are not sure.
+
+4. Zeroing your machine
+
+![Zeroing machine](https://github.com/science-hack-day/hardware-wiki/blob/master/images/XCarve%20zero%20machine.png?raw=true)
+
+Use the arrows on the right side of the screen to move the router to the start position (bottom left corner) of your cut. Take care to choose a smaller step interval as the router moves closer and closer to the material, or else you might slam the router into the material, and throw off your calibration.
+
+A properly homed router looks like this:
+![zeroed](https://github.com/science-hack-day/hardware-wiki/blob/master/images/X-Carve%20Homing.JPG?raw=true)
