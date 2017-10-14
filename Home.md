@@ -32,8 +32,7 @@ Here are a listing of the tools and materials we have available and some guides 
 
 ### Supplies / Materials
 * Assorted Fasteners (screws, etc.), 
-* T-Slot Extrusions w/ hardware
-* Wood (sheet, doles), Plastic (HDPE), Cardboard, Foam, Card Stock, Glue (multiple), ShapeLock (low-temp plastic)
+* Wood (sheet, doles), Plastic (HDPE), Foam, Glue (multiple)
 * Zip Ties, Rubberbands, Tape, Binding Wire, Thick wire (clothes hanger), Twine, Plastic Cord (weedwacker)
 
 ### Workshop Equipment
@@ -48,7 +47,7 @@ Here are a listing of the tools and materials we have available and some guides 
 * Clamps
 * Cordless Drills + chargers
 * Cordless Jigsaw + chargers
-* Dremel
+* Dremels
 * Glue Guns
 * Power Cords / Outlets
 * Screw / Drill bits
