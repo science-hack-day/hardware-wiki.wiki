@@ -101,7 +101,8 @@ When you get to this screen, measure the width of your material, and enter the t
 <img alt="Measure material" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/XCarve%20-%20Measure%20material.png?raw=true" width="100%">
 
 To measure the material thickness, you can [use a caliper](https://makezine.com/2015/11/13/how-to-use-your-digital-calipers-7-tips/):
-![Caliper](https://i0.wp.com/makezine.com/wp-content/uploads/2015/11/Store-Tool-FowlerCalipers-CloseUp.jpg?w=612&ssl=1)
+
+<img alt="Caliper" src="https://i0.wp.com/makezine.com/wp-content/uploads/2015/11/Store-Tool-FowlerCalipers-CloseUp.jpg?w=612&ssl=1" width="50%">
 
 ***
 
@@ -122,6 +123,7 @@ Make sure your material does not budge when you move it, and the router is not g
 ![Confirm bit screen](https://github.com/science-hack-day/hardware-wiki/blob/master/images/XCarve%20-%20Confirm%20the%20bit.png?raw=true)
 
 Our default bit is usually the 1/4" straight cut bit, which looks like this:
+
 ![1/4 bit](https://ballewsaw.com/media/catalog/product/cache/1/image/265x265/9df78eab33525d08d6e5fb8d27136e95/4/8/48-006.jpg)
 
 You can use a pair of calipers to confirm the width of the bit if you are not sure.
