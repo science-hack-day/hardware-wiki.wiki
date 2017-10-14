@@ -92,9 +92,10 @@ If you're a Mac user, you're all set to go!
 
 4. Click the 'Carve' button on the top left corner:
 <img alt="Carve btn" src="https://github.com/science-hack-day/hardware-wiki/blob/master/images/carve%20btn.png?raw=true" width="50%">
+ 
+***
 
-#### Carving Settings
-1. Measure your material
+5. Measure your material
 
 When you get to this screen, measure the width of your material, and enter the thickness and material type in the fields.
 
@@ -106,7 +107,7 @@ To measure the material thickness, you can [use a caliper](https://makezine.com/
 
 ***
 
-2. Secure your materal
+6. Secure your materal
 
 Next, you should make sure your material is properly secured onto the work surface.
 
@@ -118,7 +119,7 @@ Make sure your material does not budge when you move it, and the router is not g
 
 ***
 
-3. Confirm the type of bit you will be using for your cut
+7. Confirm the type of bit you will be using for your cut
 
 ![Confirm bit screen](https://github.com/science-hack-day/hardware-wiki/blob/master/images/XCarve%20-%20Confirm%20the%20bit.png?raw=true)
 
@@ -130,7 +131,7 @@ You can use a pair of calipers to confirm the width of the bit if you are not su
 
 ***
 
-4. Zeroing your machine
+8. Zeroing your machine
 
 ![Zeroing machine](https://github.com/science-hack-day/hardware-wiki/blob/master/images/XCarve%20zero%20machine.png?raw=true)
 
