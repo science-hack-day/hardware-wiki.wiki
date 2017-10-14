@@ -139,3 +139,21 @@ Use the arrows on the right side of the screen to move the router to the start p
 
 A properly homed router looks like this:
 ![zeroed](https://github.com/science-hack-day/hardware-wiki/blob/master/images/X-Carve%20Homing.JPG?raw=true)
+
+***
+
+9. Start Carving!
+
+![Start Carving](https://github.com/science-hack-day/hardware-wiki/blob/master/images/XCarve%20start%20carving.png?raw=true)
+
+Click on 'Raise Bit'.
+
+Turn on the spindle:
+![Turn on Router](https://github.com/science-hack-day/hardware-wiki/blob/master/images/XCarve%20On%20Off.JPG?raw=true)
+
+Click 'Carve'!
+
+
+## If BAD THINGS HAPPEN!
+
+Pause the Carve from your laptop, Do Not Turn Off The Spindle before stopping the X-Carve!
