@@ -27,21 +27,20 @@ Here are a listing of the tools and materials we have available and some guides 
 * Arduinos (standard, micro) & accessories + USB adaptors 
 * Motors, Steppers, motion control components (belts, pulleys, etc.)
 * Assorted Sensors (light, sound, motion)
-* Battery Packs + Batteries (3,5,12 volt output)
-* Random Electronics Junk (adapters, connectors, power supplies, etc.)
+* Random Electronics Junk (adapters, connectors, etc.)
 
 ### Supplies / Materials
 * Assorted Fasteners (screws, etc.), 
-* Wood (sheet, doles), Plastic (HDPE), Foam, Glue (multiple)
+* Wood (sheet), Glue (multiple)
 * Zip Ties, Rubberbands, Tape, Binding Wire, Thick wire (clothes hanger), Twine, Plastic Cord (weedwacker)
 
 ### Workshop Equipment
 * 3D Printer
-* Drill Press
+* Dremel Press
 * Miter Saw
 * Saw Horses
 * Shop Vacuum
-* X-Carve
+* Shaper Origin
 
 ### Workshop Tools
 * Clamps
