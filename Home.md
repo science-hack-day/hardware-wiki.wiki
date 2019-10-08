@@ -22,36 +22,35 @@ Here are a listing of the tools and materials we have available and some guides 
 * Sewing Machine
 
 ### Electronics
-* Electronics Tools: Multimeter, soldering irons, solder, flux bottle
-* Basic Electronics Components: Passives, LEDs (assorted + RGB), wire, elec. tape, heat-shrink tubing, breadboards, blank circuit boards, assort common connectors, etc.
-* Arduinos (standard, micro) & accessories + USB adaptors 
-* Motors, Steppers, motion control components (belts, pulleys, etc.)
-* Assorted Sensors (light, sound, motion)
+* Electronics Tools: Multimeters, soldering irons, solder, flux bottle
+* Basic Electronics Components: LEDs (assorted + RGB), wire, elec. tape, heat-shrink tubing, pcb boards, breadboards, assorted common connectors and components (capacitors, resistors), etc.
+* Very limited number of Particle Photons, Raspberry Pis (bring your own if possible)
+* A scattering of sensors (light, sound, motion)
 * Random Electronics Junk (adapters, connectors, etc.)
 
 ### Supplies / Materials
 * Assorted Fasteners (screws, etc.), 
 * Wood (sheet), Glue (multiple)
-* Zip Ties, Rubberbands, Tape, Binding Wire, Thick wire (clothes hanger), Twine, Plastic Cord (weedwacker)
+* Zip Ties, Tape, Chicken wire, Twine
 
 ### Workshop Equipment
-* 3D Printer
-* Dremel Press
+* 3D Printer (Can be unreliable)
+* Drill Press
 * Miter Saw
 * Saw Horses
 * Shop Vacuum
-* Shaper Origin
+* Shaper Origin - CNC Router
 
 ### Workshop Tools
 * Clamps
 * Cordless Drills + chargers
 * Cordless Jigsaw + chargers
-* Dremels
+* Dremel
 * Glue Guns
 * Power Cords / Outlets
 * Screw / Drill bits
 * Screw Drivers (standard + tiny), Wrenches, Hex Wrenches, Cutters, etc.
-* Staple Gun + Staples
+* Stapler Gun + Staples
 
 ### Safety
 * Ear Protection: Ear Muffs
