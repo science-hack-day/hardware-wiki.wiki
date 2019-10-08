@@ -1,17 +1,16 @@
 Source: [Noisebridge docs](https://www.noisebridge.net/wiki/3D_Printing)
 
-# Monoprice Miniprinter
+# Qidi X-max 3D Printer
 
-![Monoprice printer](https://images.monoprice.com/productlargeimages/270031.jpg)
+![Qidi X-max 3D Printer](https://images-na.ssl-images-amazon.com/images/I/61mH21b3wcL._SL1000_.jpg)
 
-We have a Monoprice Select Mini 3D Printer.
+We have a Qidi X-max 3D Printer.
 Information on its specifications is found here:
-https://www.monoprice.com/product?p_id=15365.
+https://www.amazon.com/Large-Intelligent-Industrial-Grade-Printer/dp/B07JBXVCWG.
 
-The full instruction manual is found here:
-http://downloads.monoprice.com/files/manuals/15365_Manual_160415.pdf
+The full instruction manual is found in the plastic envelope next to the printer.
 
-They key thing to note is it has a 12cm cube of buildable area. [http://mpselectmini.com/](MPSelectMini.com) has a wealth of information about them.
+They key thing to note is it has 11.8''x9.8''x11.8''(300x250x300mm) of buildable area.
 
 If you are new to 3D printing, you can start by printing a Science Hack Day logo fridge magnet which you can [download from Thingiverse](https://www.thingiverse.com/thing:2540005).
 
