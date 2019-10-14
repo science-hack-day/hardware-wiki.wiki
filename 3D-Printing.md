@@ -41,13 +41,13 @@ Download the following software, decompress the zip file, and install the applic
 ![Import File](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/Import%20your%20file.png)
 
 3. Select the following settings:
-Material: PLA
-Config: Fine
-Layer Height: 0.2 mm
-Infill: 15%
-Add Support: Leave unchecked unless your print has any over-hanging elements.
+  * Material: PLA
+  * Config: Fine
+  * Layer Height: 0.2 mm
+  * Infill: 15%
+  * Add Support: Leave unchecked unless your print has any over-hanging elements.
 
-You probably don't need to tweak any of the rest of the settings.
+  You probably don't need to tweak any of the rest of the settings.
 
 ![Select Settings](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/Print%20Settings.png)
 
