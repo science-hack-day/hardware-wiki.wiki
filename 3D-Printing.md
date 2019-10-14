@@ -51,15 +51,24 @@ Download the following software, decompress the zip file, and install the applic
 
 ![Select Settings](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/Print%20Settings.png)
 
-5. Click Prepare on the bottom-right corner
+4. Click Prepare on the bottom-right corner
 
 ![Click Prepare](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/Click%20Prepare.png)
 
-6. Click the Wifi icon on the bottom-left corner, enter the following credentials, and click the Paper Airplane Icon:
+5. Click the Wifi icon on the bottom-left corner, enter the following credentials, and click the Paper Airplane Icon:
 IP Address: [Insert IP]
 Choose Name: [Insert Name]
 
 ![Send to Wifi](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/Send%20to%20Wifi.png)
+
+6. Watch the progress screen till the temperatures heat up the extruder and platform to the target temperatures (this will take a while so be patient).
+
+7. The printer will start printing.
+
+8. Wait for it to finish and enjoy your finished item by twisting the print mat to separate the item from the mat.
+
+9. Make sure to return the mat to the platform, and use the binder clips to hold the mat to the platform.
+
 
 ## Additional Features:
 
@@ -67,38 +76,6 @@ Choose Name: [Insert Name]
 - Left Button: Click to select and drag the model for operations
 
 [Mouse Guide](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/3.Mouse%20Guide.05.41%20PM.png)
-
-3. Choose the file (.STL format) you want to print (there is a [test file](https://www.thingiverse.com/thing:2540005) you can download from Thingiverse, or you can select your own)
-
-![Add Documents](https://github.com/science-hack-day/hardware-wiki/blob/master/images/select%20file.png?raw=true)
-
-4. The file shows up in the preview window.
-
-![Slicer imported view](https://github.com/science-hack-day/hardware-wiki/blob/master/images/preview%20file.png?raw=true)
-
-5. Click "Export G-code" to export the g-code file to the SD card (inserted in the computer).
-
-Note: Don't use the path as shown on screen, pick the "F:" drive. Sometimes, the SD-card isn't recognized unless you take out the adapter, insert the SD-card into that and put the whole module in!
-
-![Export G-code](https://github.com/science-hack-day/hardware-wiki/blob/master/images/export%20g-code.png?raw=true)
-
-7. Remove the SD card from the micro SD card adapter in the Threed computer.
-
-8. Insert SD card gently into a slot on the right side of the 3D printer.
-
-9. Move the knob till it points at Print and push it like a button.
-
-9. Turn the knob to Choose the file you want to print and push it like a button.
-
-10. Push the button to print.
-
-11. Watch the progress screen till the temperatures heat up the extruder and platform to the target temperatures (this will take a while so be patient).
-
-12. The printer will start printing.
-
-13. Wait for it to finish and enjoy your finished item by scraping it off the build platform with a thin piece of metal.
-
-14. If the blue masking tape is damaged in the process, remove it and apply some fresh masking tape to the printer surface.
 
 ## Filaments
 There are many colors of filament spools to use for printing projects. Take note of which plastic type your filament is and choose settings appropriately. The wrong plastic can damage the printer and make your prints look look like drek.
