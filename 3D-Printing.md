@@ -81,10 +81,10 @@ There are many colors of filament spools to use for printing projects. Take note
 ### ABS Plastic - We're not allowing ABS at this venue, as there isn't good venting
 
 ### PLA Plastic
-* Feedrate: 80
-* Travel feedrate: 100
-* Temperature: 180 degrees C
-* Print on blue painter's tape
+* Print Speed: 60 mm/s
+* Travel Speed: 100 mm/s
+* Temperature: 190 degrees C
+* Print on white side of print mat (binder clip the mat to the platform)
 * Smells like Canadian maple syrup
 
 ## 3D Modeling Software
