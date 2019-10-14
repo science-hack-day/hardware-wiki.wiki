@@ -16,25 +16,57 @@ If you are new to 3D printing, you can start by printing a Science Hack Day logo
 
 ![Science Hack Day Logo rendering](https://github.com/science-hack-day/hardware-wiki/blob/master/images/shd%20thingiverse.jpg?raw=true)
 
-## Installing Software on your laptop
-* Install [Slicer](http://slic3r.org/).
-* Download the [Monoprice printer configuration file](https://drive.google.com/file/d/0ByPjSf143rlyNXRLeTFMbWR2NHM/view).
-* Open Slicer and click File Menu --> Load Config Bundle..
-* Select the previously downloaded config file.
-* Verify important settings like (see [manual](http://downloads.monoprice.com/files/manuals/15365_Manual_160415.pdf) for more recommendations):
-    * Printer Settings tab > bed size: 120mm x 120mm
-    * Printer Settings tab > print size: 60mm x 60mm
-* Turn your STL file into a GCODE file with the MONOPRICE settings before putting the GCODE onto an SD card and putting it into the monoprice printer.
+## Installing Software on your laptop, 
+* Download the following software, decompress the zip file, and install the application.
+For Macs:
+Download this file: https://www.dropbox.com/s/tle6df2f2j8l36h/QIDI-Print%205.1.18.zip?dl=0
+Detailed instructions here: https://www.dropbox.com/s/fs5r5xn08b0c92b/X-max%28Software%29Mac.pdf?dl=0
+
+For Windows:
+Download this file: https://www.dropbox.com/s/99e03ksti38e597/Qidi%20Setup%205.1.18.exe?dl=0
+Detailed instructions here: https://www.dropbox.com/s/s3j1fddk5cnva1l/X-max%28Software%29.pdf?dl=0
+
+* Double-click the zip file to decompress and install.
+
+![Decompress the File](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/1.Decompress.03.18%20PM.png)
 
 ## Running the Print on your Laptop
 
-1. Open the Slicer app
+1. Double-click the QIDI-Print icon to open the app; Select "X-MAX" Printer:
 
-![Slic3r logo](https://github.com/science-hack-day/hardware-wiki/blob/master/images/1.Slic3r%20app%20logo.png?raw=true)
+![Double Click App and Select Printer](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/2.Select%20Printer.05.00%20PM.png)
 
-2. In the slicer window, click Add...
+2. Import the file (.STL format) you want to print (there is a [test file](https://www.thingiverse.com/thing:2540005) you can download from Thingiverse, or you can select your own) by clicking on the File icon on the top left corner, and selecting your file.
 
-![Slicer Window 1](https://www.noisebridge.net/images/1/1e/01_slicer_window.PNG)
+![Import File](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/Import%20your%20file.png)
+
+3. Select the following settings:
+Material: PLA
+Config: Fine
+Layer Height: 0.2 mm
+Infill: 15%
+Add Support: Leave unchecked unless your print has any over-hanging elements.
+
+You probably don't need to tweak any of the rest of the settings.
+
+![Select Settings](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/Print%20Settings.png)
+
+5. Click Prepare on the bottom-right corner
+
+![Click Prepare](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/Click%20Prepare.png)
+
+6. Click the Wifi icon on the bottom-left corner, enter the following credentials, and click the Paper Airplane Icon:
+IP Address: [Insert IP]
+Choose Name: [Insert Name]
+
+![Send to Wifi](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/Send%20to%20Wifi.png)
+
+## Additional Features:
+
+(A) Introduction of Mouse Function:
+- Left Button: Click to select and drag the model for operations
+
+[Mouse Guide](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/3.Mouse%20Guide.05.41%20PM.png)
 
 3. Choose the file (.STL format) you want to print (there is a [test file](https://www.thingiverse.com/thing:2540005) you can download from Thingiverse, or you can select your own)
 
