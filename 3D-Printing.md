@@ -19,14 +19,12 @@ If you are new to 3D printing, you can start by printing a Science Hack Day logo
 ## Installing Software on your laptop, 
 Download the following software, decompress the zip file, and install the application.
 * For Macs:
-Download this file: https://www.dropbox.com/s/tle6df2f2j8l36h/QIDI-Print%205.1.18.zip?dl=0
-
-Detailed instructions here: https://www.dropbox.com/s/fs5r5xn08b0c92b/X-max%28Software%29Mac.pdf?dl=0
+  * Download this file: https://www.dropbox.com/s/tle6df2f2j8l36h/QIDI-Print%205.1.18.zip?dl=0
+  * Detailed instructions here: https://www.dropbox.com/s/fs5r5xn08b0c92b/X-max%28Software%29Mac.pdf?dl=0
 
 * For Windows:
-Download this file: https://www.dropbox.com/s/99e03ksti38e597/Qidi%20Setup%205.1.18.exe?dl=0
-
-Detailed instructions here: https://www.dropbox.com/s/s3j1fddk5cnva1l/X-max%28Software%29.pdf?dl=0
+  * Download this file: https://www.dropbox.com/s/99e03ksti38e597/Qidi%20Setup%205.1.18.exe?dl=0
+  * Detailed instructions here: https://www.dropbox.com/s/s3j1fddk5cnva1l/X-max%28Software%29.pdf?dl=0
 
 * Double-click the zip file to decompress and install.
 
