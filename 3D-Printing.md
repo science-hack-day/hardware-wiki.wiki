@@ -1,5 +1,3 @@
-Source: [Noisebridge docs](https://www.noisebridge.net/wiki/3D_Printing)
-
 # Qidi X-max 3D Printer
 
 ![Qidi X-max 3D Printer](https://images-na.ssl-images-amazon.com/images/I/61mH21b3wcL._SL1000_.jpg)
