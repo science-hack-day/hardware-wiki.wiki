@@ -54,8 +54,8 @@ Download the following software, decompress the zip file, and install the applic
 ![Click Prepare](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/Click%20Prepare.png)
 
 5. Click the Wifi icon on the bottom-left corner, enter the following credentials, and click the Paper Airplane Icon:
-IP Address: [Insert IP]
-Choose Name: [Insert Name]
+IP Address: 172.31.33.209
+Name: "3dprinter-27C964-"
 
 ![Send to Wifi](https://github.com/science-hack-day/hardware-wiki/raw/master/images/x-max/Send%20to%20Wifi.png)
 
