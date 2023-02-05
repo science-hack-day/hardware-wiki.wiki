@@ -17,7 +17,7 @@ If you are new to 3D printing, you can start by printing a Science Hack Day logo
 ## Installing Software on your laptop, 
 Download the following software, decompress the zip file, and install the application.
 
-* Download this file: https://www.qd3dprinter.com/software/
+* Download this file: http://qd3dprinter.com/software
 * Detailed instructions here: https://www.dropbox.com/s/fs5r5xn08b0c92b/X-max%28Software%29Mac.pdf?dl=0
 
 * Double-click the zip file to decompress and install.
